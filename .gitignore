@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data (large media files)
+video/*
+audio/*
+transcripts/*
+youtube_transcripts/*
+!video/.gitkeep
+!audio/.gitkeep
+!transcripts/.gitkeep
+!youtube_transcripts/.gitkeep
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
